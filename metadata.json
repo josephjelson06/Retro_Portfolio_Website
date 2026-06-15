@@ -1,0 +1,6 @@
+{
+  "name": "Retro RPG Developer Portfolio",
+  "description": "A 16-bit retro RPG style developer portfolio containing a Trainer Profile Card, Technical Inventory Grid, Quest Log list, and a Bestiary of digital beasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
